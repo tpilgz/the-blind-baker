@@ -12,6 +12,7 @@ Website for The Blind Baker, New Lambton NSW. Plain HTML, no build step.
 - Opening hours and phone numbers
 
 ## Publishing on Cloudflare Pages
-Workers & Pages → Create → Pages → Connect to Git → pick this repo →
-Framework preset: None, build command: blank, output directory: `/`.
-Then Custom domains → add `theblindbaker.com.au` (and `www.theblindbaker.com.au`).
+This repo is already linked to the Cloudflare Pages project `the-blind-baker`.
+- Every branch gets a preview address on `the-blind-baker.pages.dev`.
+- Merging into `main` publishes to `the-blind-baker.pages.dev`, and to the custom domain once one is added.
+- To add the domain: Cloudflare → Workers & Pages → `the-blind-baker` → Custom domains → add `theblindbaker.com.au`.
